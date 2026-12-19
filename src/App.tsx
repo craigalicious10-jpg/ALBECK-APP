@@ -21,6 +21,7 @@ import {
 import { OrderSheet } from './components/OrderSheet';
 import { AddPartModal } from './components/AddPartModal';
 import { formatKes, normalizeKenyanPhone } from './utils/whatsapp';
+import heroWorkshopImg from './assets/images/hero_workshop_1797687868179.jpg';
 
 // =============================================================================
 // EDIT YOUR SHOP DETAILS, WHATSAPP NUMBER, AND PARTS PRICES HERE
@@ -257,7 +258,7 @@ const PARTS_CATALOG: PartItem[] = [
 // END OF EDITABLE SHOP CONFIGURATION
 // =============================================================================
 
-const HERO_IMAGE = '/src/assets/images/hero_workshop_1797687868179.jpg';
+const HERO_IMAGE = heroWorkshopImg;
 const CART_STORAGE_KEY = 'albeck_cart_v1';
 const CUSTOMER_STORAGE_KEY = 'albeck_customer_v1';
 const CUSTOM_PARTS_STORAGE_KEY = 'albeck_custom_parts_v1';
