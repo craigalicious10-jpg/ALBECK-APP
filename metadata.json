@@ -1,0 +1,6 @@
+{
+  "name": "Albeck Enterprise",
+  "description": "Mobile-first motorcycle spares ordering catalog for Albeck Enterprise. Browse parts, build your order in KES, and send straight to WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
